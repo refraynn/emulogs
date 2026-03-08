@@ -1,0 +1,18 @@
+Device: Samsung S25 Ultra (SD)
+Emulator: Dolphin (v2512)
+Game: NEW Super Mario Bros. Wii 
+GPU Driver: Qualcomm Adreno 840 
+Graphics Backend: OpenGL
+Performance Report: Great
+Settings:
+- Dual Core enabled
+- 2x Native Resolution (720p)
+- Anti-Aliasing OFF
+- 8x Anisotropic Filtering 
+- FORCE LINEAR Texture Filtering
+- V-Sync OFF
+- EXCLUSIVE UBERSHADERS Compilation
+EmuReady Link: 
+https://www.emuready.com/listings/24f449b8-bde0-407e-bdfa-ca3439da86b4
+
+Please leave a pull request or EmuReady comment if you have any questions.
